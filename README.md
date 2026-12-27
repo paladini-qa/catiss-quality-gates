@@ -6,7 +6,7 @@ Orientação do Prof. Dr. Everton Coimbra de Araújo
 
 Quais falhas justificam bloquear uma implantação e quanto custa detectá-las? A pesquisa compara cinco configurações de CI/CD usando o CatIss, classificador de issues do GitHub em bug, melhoria e dúvida. O estudo pretende verificar se os gates identificam lotes inadequados e quantos lotes adequados acabam bloqueados.
 
-**Estado do projeto** — A [etapa 1](docs/1-preparacao-base-dados.md) consolidou 80.084 registros. O documento contém os comandos de reprodução, os resultados dos testes e a limitação identificada no cruzamento com o treino bruto. O próximo passo é o particionamento dos dados. O piloto, os pipelines e os experimentos finais ainda estão planejados.
+**Estado do projeto** — A [etapa 1](docs/1-preparacao-base-dados.md) consolidou 80.084 registros. A [etapa 2](docs/2-particionamento-dados.md) separou os cinco conjuntos por classe e período e verificou a ausência de IDs e textos compartilhados. O próximo passo é o piloto de inferência do CatIss. Os pipelines e experimentos finais ainda estão planejados.
 
 ## Roteiro de leitura
 
@@ -48,12 +48,12 @@ Cada documento reúne o histórico de trabalho, as verificações e o ponto de r
 | Caminho | Conteúdo |
 | --- | --- |
 | [docs/](docs/) | Transcrição, [figuras extraídas](docs/figuras/) e base de conhecimento do TCC |
-| [catiss/](catiss/) e [tests/](tests/) | Rotinas de preparação, verificação de origem e testes automatizados |
+| [catiss/](catiss/) e [tests/](tests/) | Preparação, verificação de origem, particionamento e testes automatizados |
 | `artifacts/` | Arquivos gerados e bases externas locais, ignorados pelo Git |
 | [data/](data/README.md) | Dados de teste pré-processados do CatIss e instruções originais de acesso aos conjuntos |
 | [model/](model/README.md) | Configurações, arquivos do tokenizador e informações para obter o modelo salvo |
 | [notebooks/](notebooks/README.md) | Pré-processamento, treinamento e avaliação do projeto original |
-| [results/](results/README.md) | Relatório histórico da competição e [evidências da etapa 1](results/etapa-1/) em diretório separado |
+| [results/](results/README.md) | Relatório histórico da competição e evidências de [preparação](results/etapa-1/) e [particionamento](results/etapa-2/) em diretórios separados |
 
 ## Origem e créditos do CatIss
 

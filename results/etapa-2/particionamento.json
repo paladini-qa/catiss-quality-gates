@@ -1,0 +1,158 @@
+{
+  "base_sha256": "24e45eec09e944863be19c9190a55e72073992ceca18a11ea20e9e0e7c6ec384",
+  "registros": 80084,
+  "semente": 42,
+  "python": "3.15.2",
+  "numpy": "2.5.5",
+  "pandas": "3.1.2",
+  "scikit-learn": "1.10.0",
+  "intersecoes": {
+    "piloto__referencia": {
+      "id": 0,
+      "text": 0,
+      "repository": 980
+    },
+    "piloto__calibracao": {
+      "id": 0,
+      "text": 0,
+      "repository": 1009
+    },
+    "piloto__validacao": {
+      "id": 0,
+      "text": 0,
+      "repository": 1497
+    },
+    "piloto__auditoria": {
+      "id": 0,
+      "text": 0,
+      "repository": 1687
+    },
+    "referencia__calibracao": {
+      "id": 0,
+      "text": 0,
+      "repository": 1830
+    },
+    "referencia__validacao": {
+      "id": 0,
+      "text": 0,
+      "repository": 2917
+    },
+    "referencia__auditoria": {
+      "id": 0,
+      "text": 0,
+      "repository": 3392
+    },
+    "calibracao__validacao": {
+      "id": 0,
+      "text": 0,
+      "repository": 2924
+    },
+    "calibracao__auditoria": {
+      "id": 0,
+      "text": 0,
+      "repository": 3404
+    },
+    "validacao__auditoria": {
+      "id": 0,
+      "text": 0,
+      "repository": 5845
+    }
+  },
+  "particoes": {
+    "piloto": {
+      "registros": 4004,
+      "repositorios": 3465,
+      "estratos": {
+        "0": {
+          "antes_2021": 438,
+          "2021": 1567
+        },
+        "1": {
+          "antes_2021": 490,
+          "2021": 1162
+        },
+        "2": {
+          "antes_2021": 91,
+          "2021": 256
+        }
+      },
+      "sha256": "5d58d99ccc07c3a19e58677c3fe53d583cb5b744ed9d8d329684bcfcac9e83c2"
+    },
+    "referencia": {
+      "registros": 10011,
+      "repositorios": 7706,
+      "estratos": {
+        "0": {
+          "antes_2021": 1096,
+          "2021": 3918
+        },
+        "1": {
+          "antes_2021": 1225,
+          "2021": 2905
+        },
+        "2": {
+          "antes_2021": 226,
+          "2021": 641
+        }
+      },
+      "sha256": "2499fb342eda1a037a2c8f63fdcd143c6de048f4ed9845cd87fad9a19c654eeb"
+    },
+    "calibracao": {
+      "registros": 10010,
+      "repositorios": 7768,
+      "estratos": {
+        "0": {
+          "antes_2021": 1096,
+          "2021": 3917
+        },
+        "1": {
+          "antes_2021": 1225,
+          "2021": 2904
+        },
+        "2": {
+          "antes_2021": 227,
+          "2021": 641
+        }
+      },
+      "sha256": "3cfa9a14a72dea6ee683b7db790cdc25ca93cc7a348c5da7c07c6c82a7dc2e5c"
+    },
+    "validacao": {
+      "registros": 24025,
+      "repositorios": 15851,
+      "estratos": {
+        "0": {
+          "antes_2021": 2630,
+          "2021": 9403
+        },
+        "1": {
+          "antes_2021": 2939,
+          "2021": 6971
+        },
+        "2": {
+          "antes_2021": 543,
+          "2021": 1539
+        }
+      },
+      "sha256": "e5d13c8a721aa101fa097b0ec8137d565b1ec4511f4d1fe847ecd27abab61859"
+    },
+    "auditoria": {
+      "registros": 32034,
+      "repositorios": 19775,
+      "estratos": {
+        "0": {
+          "antes_2021": 3507,
+          "2021": 12537
+        },
+        "1": {
+          "antes_2021": 3920,
+          "2021": 9295
+        },
+        "2": {
+          "antes_2021": 724,
+          "2021": 2051
+        }
+      },
+      "sha256": "0ec2a5ff12703823336450c0a8cd8a123fde75723cc546adf64e32b4ef533a53"
+    }
+  }
+}
