@@ -1,0 +1,24 @@
+{
+  "sha256": {
+    "github-labels-top3-803k-test.tar.gz": "b2a0cfcdfe77008d946fd4044c28329ae47415067f03374f4e3f5ed182913db1",
+    "github-labels-top3-803k-train.tar.gz": "884e1b38c8d0ceb39c4fbabb5fe34b932f8429c485c0b3b734a8b2669006b330",
+    "test_clean_concat_200.csv": "64e3e61fa6d182d5f94ac9f154a5124f5bed0db118bb1c0c0451f3f2d0491e30",
+    "base.csv": "24e45eec09e944863be19c9190a55e72073992ceca18a11ea20e9e0e7c6ec384"
+  },
+  "rotulos_por_codigo": {
+    "0": "bug",
+    "1": "enhancement",
+    "2": "question"
+  },
+  "pares_conferidos": {
+    "0": 40288,
+    "1": 33203,
+    "2": 7027
+  },
+  "registros_treino_bruto": 722899,
+  "urls_distintas_teste": 80138,
+  "urls_distintas_consolidadas": 80001,
+  "urls_comuns_treino_teste": 5426,
+  "urls_comuns_treino_consolidada": 5403,
+  "registros_consolidados_com_url_no_treino": 5474
+}

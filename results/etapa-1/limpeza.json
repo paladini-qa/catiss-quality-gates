@@ -1,0 +1,73 @@
+{
+  "python": "3.15.2",
+  "pandas": "3.1.2",
+  "entrada": {
+    "arquivo": "test_clean_concat_200.csv",
+    "sha256": "64e3e61fa6d182d5f94ac9f154a5124f5bed0db118bb1c0c0451f3f2d0491e30",
+    "registros": 80518,
+    "repositorios": 37817,
+    "classes": {
+      "0": 40288,
+      "1": 33203,
+      "2": 7027
+    },
+    "anos": {
+      "2007": 2,
+      "2008": 3,
+      "2009": 1,
+      "2011": 4,
+      "2012": 27,
+      "2013": 58,
+      "2014": 146,
+      "2015": 202,
+      "2016": 366,
+      "2017": 656,
+      "2018": 1158,
+      "2019": 2533,
+      "2020": 15326,
+      "2021": 60036
+    }
+  },
+  "validacao": {
+    "textos_ausentes": 0,
+    "textos_em_branco": 0,
+    "rotulos_ausentes": 0,
+    "rotulos_invalidos": 0
+  },
+  "limpeza": {
+    "duplicatas_excedentes_na_entrada": 159,
+    "textos_conflitantes": 137,
+    "registros_excluidos_por_conflito": 280,
+    "duplicatas_ja_excluidas_por_conflito": 5,
+    "duplicatas_remanescentes_excluidas": 154
+  },
+  "consolidada": {
+    "registros": 80084,
+    "repositorios": 37753,
+    "classes": {
+      "0": 40109,
+      "1": 33036,
+      "2": 6939
+    },
+    "anos": {
+      "2007": 2,
+      "2008": 3,
+      "2009": 1,
+      "2011": 4,
+      "2012": 27,
+      "2013": 58,
+      "2014": 146,
+      "2015": 200,
+      "2016": 365,
+      "2017": 656,
+      "2018": 1146,
+      "2019": 2525,
+      "2020": 15244,
+      "2021": 59707
+    }
+  },
+  "sha256": {
+    "base.csv": "24e45eec09e944863be19c9190a55e72073992ceca18a11ea20e9e0e7c6ec384",
+    "exclusoes.csv": "1aea34380dc8850708486c8daa19783d4b6c7352ef12265b8b5cc46620e8196c"
+  }
+}
