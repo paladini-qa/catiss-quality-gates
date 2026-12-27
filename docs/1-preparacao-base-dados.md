@@ -77,4 +77,10 @@ Os [sete testes](../tests/test_preparation.py) passaram, incluindo preservação
 
 Atualizei somente a § 3.2.1 do repositório acadêmico no commit `f851589`. Conferi a inclusão do capítulo, a chave de citação, as chaves LaTeX e os números contra os relatórios. O TeX Live 2021 estava indisponível para recompilar e conferir a paginação. A [etapa 2](2-particionamento-dados.md) começa pela conferência da assinatura de `base.csv` antes da divisão dos dados.
 
+### 2026-12-27 — Correção da redação e fluxo de branches
+
+O commit acadêmico `25e2913` corrigiu a edição anterior de `f851589`. A seção 3.2.1 voltou ao texto original. O capítulo 4 apresenta a limpeza, a distribuição por classe e a interseção das URLs. O capítulo 5 discute a limitação para a análise de desempenho em issues inéditas. A comparação com `9cd9c1d` confirmou que os capítulos 1 a 3 são idênticos. Verifiquei a ordem dos cinco capítulos, referências, totais e percentuais. A compilação com TeX Live 2021 permanece pendente.
+
+Por orientação do autor, as próximas atualizações do texto acadêmico ficam restritas aos capítulos 4 e 5. O [AGENTS.md](../AGENTS.md) registra essa regra e o uso de branches encadeadas com o mesmo nome nos dois repositórios. A próxima branch é `2-particionamento-dados`.
+
 [Índice das etapas](../README.md#etapas) · [Orientações de registro](../AGENTS.md#registro)

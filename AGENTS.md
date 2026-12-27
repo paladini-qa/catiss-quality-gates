@@ -10,6 +10,13 @@ Este repositório reúne o CatIss original e o planejamento do TCC de Vitor Pala
 4. **Não altere parâmetros, métricas ou critérios científicos sem aprovação explícita de Vitor Paladini.** Se uma lacuna exigir uma escolha que afete a metodologia, apresente a decisão, a seção do TCC e o impacto. Continue as tarefas independentes enquanto aguarda a resposta.
 5. Diferencie requisitos do TCC, sugestões de implementação, decisões aprovadas e resultados observados. Registre as decisões científicas aprovadas e seus efeitos em [pendências](docs/pendencias.md). Identifique a execução e os artefatos que sustentam cada resultado.
 
+## Redação do TCC
+
+**Somente os capítulos 4 e 5 podem receber atualizações de conteúdo no repositório acadêmico.** Preserve integralmente a introdução, o referencial teórico, os materiais e métodos e as demais seções existentes. Não altere o PDF da proposta nem a transcrição para refletir a execução.
+
+- Registre resultados verificados e sua discussão no capítulo 4 (`capitulos/cap-resultados.tex`). Use o capítulo 5 (`capitulos/cap-consideracoes-finais.tex`) para limitações, conclusões sustentadas pelos resultados e trabalhos futuros.
+- Antes de publicar, confira os números com as evidências da etapa e verifique que os capítulos 1 a 3 permanecem idênticos à versão original do TCC (`9cd9c1d`). Registre no histórico da etapa o commit acadêmico e as validações efetuadas.
+
 <a id="registro"></a>
 
 ## Registro obrigatório de cada etapa
@@ -22,12 +29,12 @@ Em cada entrada datada, descreva brevemente o que fez, os arquivos ou artefatos 
 
 ## Branches por etapa
 
-A branch inicial é `chore/configuracao-agentes`. A primeira etapa começa em `1-preparacao-base-dados`, criada a partir do commit que consolida a documentação inicial. Cada etapa seguinte parte do último commit da etapa anterior.
+Use o mesmo nome de branch de etapa nos repositórios `paladini-qa/catiss-quality-gates` e `paladini-qa/tcc-vitor-paladini`. O software partiu de `chore/configuracao-agentes` e o TCC partiu da sua própria `main`. Em ambos, a primeira etapa é `1-preparacao-base-dados`. Cada etapa seguinte parte do último commit da etapa anterior **no respectivo repositório**.
 
 1. Antes de encerrar uma etapa, confira a branch ativa, revise as alterações e execute as verificações pertinentes. Só marque a etapa como concluída e avance quando seu registro documentar o trabalho realizado e as verificações.
 2. Consolide o trabalho da etapa na própria branch com Conventional Commits. Confira o commit final e se a árvore de trabalho está limpa. Preserve alterações alheias à etapa.
 3. Se houver etapa seguinte, crie e ative a branch com `git switch -c <numero>-<nome-da-etapa>` a partir da branch recém-concluída. Use o nome do arquivo da próxima etapa sem a extensão `.md`. A síntese final do [plano](docs/plano-de-implementacao.md) integra a etapa 8 (§ 3.2.8).
-4. Verifique se ambas as branches apontam para o mesmo commit na transição. Informe a branch concluída, o commit e a nova branch ativa. Aguarde a solicitação de trabalho da próxima etapa antes de iniciar sua implementação.
+4. Publique as branches de etapa nos dois repositórios. Confira em cada um se a nova branch e a anterior apontam para o mesmo commit na transição e se o remoto está sincronizado. Os hashes do software e do TCC são independentes. Informe os dois commits e a nova branch ativa. Aguarde a solicitação de trabalho da próxima etapa antes de iniciar sua implementação.
 
 Mantenha as branches concluídas como pontos de retomada. Não apague nem reescreva seu histórico. Não volte à `main` nem faça merge entre etapas. Se a próxima branch já existir, confira o histórico antes de retomá-la e preserve os commits existentes.
 
