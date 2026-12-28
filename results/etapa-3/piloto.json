@@ -1,0 +1,419 @@
+{
+  "inicio": "2026-12-27T20:59:41.402342-03:00",
+  "ambiente": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "cpu": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+    "python": "3.13.17",
+    "pacotes": {
+      "Jinja2": "3.1.6",
+      "MarkupSafe": "3.0.4",
+      "PyYAML": "6.0.5",
+      "certifi": "2026.11.20",
+      "charset-normalizer": "3.5.3",
+      "cloudpickle": "3.1.3",
+      "colorama": "0.4.6",
+      "coloredlogs": "15.0.1",
+      "filelock": "4.7.0",
+      "flatbuffers": "26.12.11",
+      "fsspec": "2026.9.0",
+      "huggingface_hub": "0.36.2",
+      "humanfriendly": "10.1",
+      "idna": "3.22",
+      "joblib": "1.6.0",
+      "ml_dtypes": "0.7.0",
+      "mpmath": "1.3.0",
+      "narwhals": "2.31.0",
+      "networkx": "3.7",
+      "numpy": "2.5.5",
+      "onnx": "1.19.1",
+      "onnxruntime": "1.23.2",
+      "packaging": "26.4",
+      "pandas": "3.1.2",
+      "pip": "26.2.2",
+      "protobuf": "7.37.1",
+      "psutil": "7.2.2",
+      "pyreadline3": "5.0.5",
+      "python-dateutil": "4.0.0",
+      "regex": "2026.12.28",
+      "requests": "2.34.2",
+      "safetensors": "0.8.0",
+      "scikit-learn": "1.10.0",
+      "scipy": "1.18.1",
+      "setuptools": "84.2.1",
+      "sympy": "1.14.0",
+      "threadpoolctl": "3.8.0",
+      "tokenizers": "0.22.2",
+      "torch": "2.8.0",
+      "tqdm": "4.70.2",
+      "transformers": "4.57.3",
+      "typing_extensions": "4.16.0",
+      "tzdata": "2026.6",
+      "urllib3": "2.8.1"
+    }
+  },
+  "parametros": {
+    "semente": 42,
+    "threads_intra": 6,
+    "threads_inter": 1,
+    "tokens": 200,
+    "batch": 100,
+    "opset": 17,
+    "truncamento": "direita",
+    "padding": "direita",
+    "dispositivo": "CPU"
+  },
+  "etapa_2_sha256": "a43a4e3d5289be23655bd9428c406395c2c9ffb0f6c005dfbc95b82ca7be6b21",
+  "fontes_sha256": {
+    "catiss/benchmark.py": "cb0ce620781a144333334779eee054352abde24644391a36bd1156ea91c7388a",
+    "catiss/inference.py": "aa2a761e0dc4c12277cabfa0a35e063368b4b44eceda4c53eeff0e6dc9b6b719",
+    "catiss/pilot.py": "cabbc8ef87da1b01728868b2b41f35eda2e579fdae6e259fe420f3936d5649f6",
+    "catiss/partition.py": "3a8c3d733393a8179161be8cf16566795d56730cbfd23bb2183c17c25bff8b39",
+    "requirements-piloto.txt": "69de87f15133fcab91a8659c0562c5f1412053547b110d4e9ae4dfa0b5891596",
+    "model/config.json": "33c4c98537f1700a6b3e21166cae26893ef2f9fa1f53976d95434f3858cbb47d",
+    "model/tokenizer.json": "2989a1589191d31125c941504362a8dd916ddd1c9cf7602acb58843b6a7d966a",
+    "model/model_args.json": "bb59673cd18b2e4cadff41fc98102dc5f706c05f39061c2d7ba3128ffcb2085c"
+  },
+  "arquivos_sha256": {
+    "pytorch_model.bin": "e362c324de13d04dfe002371a391a20453b6ec490a65d3364910a6d23fea3d6e",
+    "catiss.onnx": "703838ac0bc3684ea886b82539aec3b33fbdd3cdfeab48e3bddedf674f5a2257",
+    "catiss-int8.onnx": "6166b8c0e13407e33d5a04141d6791446b59292b3303c17fdc760191bc14fece",
+    "lote.csv": "9859074ccaa77afc905fb1cdea9e2c0487e30bbd7cded62d49339a8bef41fb59",
+    "entradas.npz": "d7b0d7f14b9067a98dbfc895065305a7aee273158234689ea7fddaf24c37b0cb"
+  },
+  "estratos": {
+    "0": {
+      "antes_2021": 66,
+      "2021": 235
+    },
+    "1": {
+      "antes_2021": 73,
+      "2021": 174
+    },
+    "2": {
+      "antes_2021": 14,
+      "2021": 38
+    }
+  },
+  "execucoes": [
+    {
+      "duracao_ns": 110090284200,
+      "pico_bytes": 3603136512,
+      "modelo": "pytorch-fp32",
+      "repeticao": 1,
+      "ordem": 1,
+      "matriz": [
+        [
+          271,
+          28,
+          2
+        ],
+        [
+          27,
+          216,
+          4
+        ],
+        [
+          12,
+          9,
+          31
+        ]
+      ],
+      "predicoes_sha256": "5f77b71b6d8f979bd2c58410c5e823130ee6af08540958dbb260c2ead3105396",
+      "metricas": {
+        "macro_f1": 0.8158998633050749,
+        "recall_bug": 0.9003322259136213,
+        "recall_melhoria": 0.8744939271255061,
+        "recall_duvida": 0.5961538461538461
+      }
+    },
+    {
+      "duracao_ns": 124068756800,
+      "pico_bytes": 2245668864,
+      "modelo": "onnx-fp32",
+      "repeticao": 1,
+      "ordem": 2,
+      "matriz": [
+        [
+          271,
+          28,
+          2
+        ],
+        [
+          27,
+          216,
+          4
+        ],
+        [
+          12,
+          9,
+          31
+        ]
+      ],
+      "predicoes_sha256": "5f77b71b6d8f979bd2c58410c5e823130ee6af08540958dbb260c2ead3105396",
+      "metricas": {
+        "macro_f1": 0.8158998633050749,
+        "recall_bug": 0.9003322259136213,
+        "recall_melhoria": 0.8744939271255061,
+        "recall_duvida": 0.5961538461538461
+      }
+    },
+    {
+      "duracao_ns": 58512850100,
+      "pico_bytes": 1818791936,
+      "modelo": "onnx-int8",
+      "repeticao": 1,
+      "ordem": 3,
+      "matriz": [
+        [
+          271,
+          27,
+          3
+        ],
+        [
+          29,
+          209,
+          9
+        ],
+        [
+          10,
+          9,
+          33
+        ]
+      ],
+      "predicoes_sha256": "b9319b8352997defa7ffecffbfaa066119be935db048b13d126cd85385717fff",
+      "metricas": {
+        "macro_f1": 0.8056920811670195,
+        "recall_bug": 0.9003322259136213,
+        "recall_melhoria": 0.8461538461538461,
+        "recall_duvida": 0.6346153846153846
+      }
+    },
+    {
+      "duracao_ns": 105780366800,
+      "pico_bytes": 2245668864,
+      "modelo": "onnx-fp32",
+      "repeticao": 2,
+      "ordem": 1,
+      "matriz": [
+        [
+          271,
+          28,
+          2
+        ],
+        [
+          27,
+          216,
+          4
+        ],
+        [
+          12,
+          9,
+          31
+        ]
+      ],
+      "predicoes_sha256": "5f77b71b6d8f979bd2c58410c5e823130ee6af08540958dbb260c2ead3105396",
+      "metricas": {
+        "macro_f1": 0.8158998633050749,
+        "recall_bug": 0.9003322259136213,
+        "recall_melhoria": 0.8744939271255061,
+        "recall_duvida": 0.5961538461538461
+      }
+    },
+    {
+      "duracao_ns": 57943542300,
+      "pico_bytes": 1818144768,
+      "modelo": "onnx-int8",
+      "repeticao": 2,
+      "ordem": 2,
+      "matriz": [
+        [
+          271,
+          27,
+          3
+        ],
+        [
+          29,
+          209,
+          9
+        ],
+        [
+          10,
+          9,
+          33
+        ]
+      ],
+      "predicoes_sha256": "b9319b8352997defa7ffecffbfaa066119be935db048b13d126cd85385717fff",
+      "metricas": {
+        "macro_f1": 0.8056920811670195,
+        "recall_bug": 0.9003322259136213,
+        "recall_melhoria": 0.8461538461538461,
+        "recall_duvida": 0.6346153846153846
+      }
+    },
+    {
+      "duracao_ns": 104316229600,
+      "pico_bytes": 3602792448,
+      "modelo": "pytorch-fp32",
+      "repeticao": 2,
+      "ordem": 3,
+      "matriz": [
+        [
+          271,
+          28,
+          2
+        ],
+        [
+          27,
+          216,
+          4
+        ],
+        [
+          12,
+          9,
+          31
+        ]
+      ],
+      "predicoes_sha256": "5f77b71b6d8f979bd2c58410c5e823130ee6af08540958dbb260c2ead3105396",
+      "metricas": {
+        "macro_f1": 0.8158998633050749,
+        "recall_bug": 0.9003322259136213,
+        "recall_melhoria": 0.8744939271255061,
+        "recall_duvida": 0.5961538461538461
+      }
+    },
+    {
+      "duracao_ns": 58303064500,
+      "pico_bytes": 1817894912,
+      "modelo": "onnx-int8",
+      "repeticao": 3,
+      "ordem": 1,
+      "matriz": [
+        [
+          271,
+          27,
+          3
+        ],
+        [
+          29,
+          209,
+          9
+        ],
+        [
+          10,
+          9,
+          33
+        ]
+      ],
+      "predicoes_sha256": "b9319b8352997defa7ffecffbfaa066119be935db048b13d126cd85385717fff",
+      "metricas": {
+        "macro_f1": 0.8056920811670195,
+        "recall_bug": 0.9003322259136213,
+        "recall_melhoria": 0.8461538461538461,
+        "recall_duvida": 0.6346153846153846
+      }
+    },
+    {
+      "duracao_ns": 104370213300,
+      "pico_bytes": 3602882560,
+      "modelo": "pytorch-fp32",
+      "repeticao": 3,
+      "ordem": 2,
+      "matriz": [
+        [
+          271,
+          28,
+          2
+        ],
+        [
+          27,
+          216,
+          4
+        ],
+        [
+          12,
+          9,
+          31
+        ]
+      ],
+      "predicoes_sha256": "5f77b71b6d8f979bd2c58410c5e823130ee6af08540958dbb260c2ead3105396",
+      "metricas": {
+        "macro_f1": 0.8158998633050749,
+        "recall_bug": 0.9003322259136213,
+        "recall_melhoria": 0.8744939271255061,
+        "recall_duvida": 0.5961538461538461
+      }
+    },
+    {
+      "duracao_ns": 105615279300,
+      "pico_bytes": 2245693440,
+      "modelo": "onnx-fp32",
+      "repeticao": 3,
+      "ordem": 3,
+      "matriz": [
+        [
+          271,
+          28,
+          2
+        ],
+        [
+          27,
+          216,
+          4
+        ],
+        [
+          12,
+          9,
+          31
+        ]
+      ],
+      "predicoes_sha256": "5f77b71b6d8f979bd2c58410c5e823130ee6af08540958dbb260c2ead3105396",
+      "metricas": {
+        "macro_f1": 0.8158998633050749,
+        "recall_bug": 0.9003322259136213,
+        "recall_melhoria": 0.8744939271255061,
+        "recall_duvida": 0.5961538461538461
+      }
+    }
+  ],
+  "comparacao": {
+    "pytorch-fp32": {
+      "elegivel": true,
+      "original_menos_alternativa": {
+        "macro_f1": 0.0,
+        "recall_bug": 0.0,
+        "recall_melhoria": 0.0,
+        "recall_duvida": 0.0
+      },
+      "mediana_ns": 104370213300,
+      "pico_bytes": 3603136512
+    },
+    "onnx-fp32": {
+      "elegivel": true,
+      "original_menos_alternativa": {
+        "macro_f1": 0.0,
+        "recall_bug": 0.0,
+        "recall_melhoria": 0.0,
+        "recall_duvida": 0.0
+      },
+      "mediana_ns": 105780366800,
+      "pico_bytes": 2245693440
+    },
+    "onnx-int8": {
+      "elegivel": false,
+      "original_menos_alternativa": {
+        "macro_f1": 0.010207782138055366,
+        "recall_bug": 0.0,
+        "recall_melhoria": 0.02834008097165992,
+        "recall_duvida": -0.038461538461538464
+      },
+      "mediana_ns": 58303064500,
+      "pico_bytes": 1818791936
+    }
+  },
+  "congelado": {
+    "modelo": "pytorch-fp32",
+    "arquivo": "pytorch_model.bin",
+    "sha256": "e362c324de13d04dfe002371a391a20453b6ec490a65d3364910a6d23fea3d6e"
+  },
+  "fim": "2026-12-27T21:14:22.854463-03:00"
+}

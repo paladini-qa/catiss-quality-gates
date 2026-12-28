@@ -6,7 +6,7 @@ Orientação do Prof. Dr. Everton Coimbra de Araújo
 
 Quais falhas justificam bloquear uma implantação e quanto custa detectá-las? A pesquisa compara cinco configurações de CI/CD usando o CatIss, classificador de issues do GitHub em bug, melhoria e dúvida. O estudo pretende verificar se os gates identificam lotes inadequados e quantos lotes adequados acabam bloqueados.
 
-**Estado do projeto** — A [etapa 1](docs/1-preparacao-base-dados.md) consolidou 80.084 registros. A [etapa 2](docs/2-particionamento-dados.md) separou os cinco conjuntos por classe e período e verificou a ausência de IDs e textos compartilhados. O próximo passo é o piloto de inferência do CatIss. Os pipelines e experimentos finais ainda estão planejados.
+**Estado do projeto** — A [etapa 1](docs/1-preparacao-base-dados.md) consolidou 80.084 registros. A [etapa 2](docs/2-particionamento-dados.md) separou os cinco conjuntos por classe e período e verificou a ausência de IDs e textos compartilhados. A [etapa 3](docs/3-preparacao-otimizacao-catiss.md) selecionou e congelou o CatIss original em PyTorch FP32. A próxima etapa é a [indução de cenários adversos](docs/4-cenarios-adversos.md). Os pipelines e experimentos finais ainda estão planejados.
 
 ## Roteiro de leitura
 
