@@ -20,7 +20,7 @@ A proposta informa aproximadamente 74,6% de registros de 2021 na base consolidad
 ## Regras de montagem
 
 - Respeitar as [partições](metodologia.md). Amostrar sem reposição dentro do lote e sem sobreposição entre réplicas da mesma condição. Entre condições distintas da mesma partição, registrar a reutilização permitida e considerar a dependência.
-- Derivar sementes por condição e réplica a partir de **100** para validação e **200** para auditoria. Registrar os valores efetivos nos manifestos. O algoritmo de derivação está [em aberto](pendencias.md#amostragem).
+- Derivar sementes por condição e réplica a partir de **100** para validação e **200** para auditoria. A [etapa 4](4-cenarios-adversos.md) registra a derivação e as [sementes efetivas](../results/etapa-4/lotes.csv).
 - Arredondar contagens de classes pelos maiores restos, preservando o tamanho total. Verificar previamente a disponibilidade de cada estrato para as cinco réplicas. Se faltar capacidade, registrar a insuficiência antes de qualquer alteração.
 - Preservar IDs e violações introduzidas em ambos os lotes para conferência independente. Submeter o mesmo candidato às cinco configurações. São 30 pares, 150 decisões principais e uma auditoria por par.
 

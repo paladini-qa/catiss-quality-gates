@@ -1,0 +1,229 @@
+{
+  "python": "3.15.2",
+  "numpy": "2.5.5",
+  "gerador": "PCG64",
+  "fontes_sha256": {
+    "base": "24e45eec09e944863be19c9190a55e72073992ceca18a11ea20e9e0e7c6ec384",
+    "referencia": "2499fb342eda1a037a2c8f63fdcd143c6de048f4ed9845cd87fad9a19c654eeb",
+    "validacao": "e5d13c8a721aa101fa097b0ec8137d565b1ec4511f4d1fe847ecd27abab61859",
+    "auditoria": "0ec2a5ff12703823336450c0a8cd8a123fde75723cc546adf64e32b4ef533a53"
+  },
+  "classes_referencia": [
+    5014,
+    4130,
+    867
+  ],
+  "capacidade": {
+    "validacao": {
+      "S0": {
+        "*/*": {
+          "disponiveis": 24025,
+          "necessarios": 3000
+        }
+      },
+      "S1": {
+        "*/*": {
+          "disponiveis": 24025,
+          "necessarios": 3000
+        }
+      },
+      "S2": {
+        "0/antes_2021": {
+          "disponiveis": 2630,
+          "necessarios": 750
+        },
+        "1/antes_2021": {
+          "disponiveis": 2939,
+          "necessarios": 620
+        },
+        "2/antes_2021": {
+          "disponiveis": 543,
+          "necessarios": 130
+        },
+        "0/2021": {
+          "disponiveis": 9403,
+          "necessarios": 750
+        },
+        "1/2021": {
+          "disponiveis": 6971,
+          "necessarios": 620
+        },
+        "2/2021": {
+          "disponiveis": 1539,
+          "necessarios": 130
+        }
+      },
+      "S3": {
+        "0/antes_2021": {
+          "disponiveis": 2630,
+          "necessarios": 1500
+        },
+        "1/antes_2021": {
+          "disponiveis": 2939,
+          "necessarios": 1240
+        },
+        "2/antes_2021": {
+          "disponiveis": 543,
+          "necessarios": 260
+        }
+      },
+      "S4": {
+        "0/*": {
+          "disponiveis": 12033,
+          "necessarios": 2250
+        },
+        "1/*": {
+          "disponiveis": 9910,
+          "necessarios": 375
+        },
+        "2/*": {
+          "disponiveis": 2082,
+          "necessarios": 375
+        }
+      },
+      "S5": {
+        "0/*": {
+          "disponiveis": 12033,
+          "necessarios": 2700
+        },
+        "1/*": {
+          "disponiveis": 9910,
+          "necessarios": 150
+        },
+        "2/*": {
+          "disponiveis": 2082,
+          "necessarios": 150
+        }
+      }
+    },
+    "auditoria": {
+      "S0": {
+        "*/*": {
+          "disponiveis": 32034,
+          "necessarios": 6000
+        }
+      },
+      "S1": {
+        "*/*": {
+          "disponiveis": 32034,
+          "necessarios": 6000
+        }
+      },
+      "S2": {
+        "0/antes_2021": {
+          "disponiveis": 3507,
+          "necessarios": 1500
+        },
+        "1/antes_2021": {
+          "disponiveis": 3920,
+          "necessarios": 1240
+        },
+        "2/antes_2021": {
+          "disponiveis": 724,
+          "necessarios": 260
+        },
+        "0/2021": {
+          "disponiveis": 12537,
+          "necessarios": 1500
+        },
+        "1/2021": {
+          "disponiveis": 9295,
+          "necessarios": 1240
+        },
+        "2/2021": {
+          "disponiveis": 2051,
+          "necessarios": 260
+        }
+      },
+      "S3": {
+        "0/antes_2021": {
+          "disponiveis": 3507,
+          "necessarios": 3005
+        },
+        "1/antes_2021": {
+          "disponiveis": 3920,
+          "necessarios": 2475
+        },
+        "2/antes_2021": {
+          "disponiveis": 724,
+          "necessarios": 520
+        }
+      },
+      "S4": {
+        "0/*": {
+          "disponiveis": 16044,
+          "necessarios": 4500
+        },
+        "1/*": {
+          "disponiveis": 13215,
+          "necessarios": 750
+        },
+        "2/*": {
+          "disponiveis": 2775,
+          "necessarios": 750
+        }
+      },
+      "S5": {
+        "0/*": {
+          "disponiveis": 16044,
+          "necessarios": 5400
+        },
+        "1/*": {
+          "disponiveis": 13215,
+          "necessarios": 300
+        },
+        "2/*": {
+          "disponiveis": 2775,
+          "necessarios": 300
+        }
+      }
+    }
+  },
+  "reutilizacao": {
+    "validacao": {
+      "ocorrencias": 18000,
+      "ids_distintos": 12970,
+      "ids_em_varios_cenarios": 4115,
+      "intersecoes": {
+        "S0_S1": 358,
+        "S0_S2": 384,
+        "S0_S3": 403,
+        "S0_S4": 353,
+        "S0_S5": 375,
+        "S1_S2": 364,
+        "S1_S3": 359,
+        "S1_S4": 362,
+        "S1_S5": 342,
+        "S2_S3": 741,
+        "S2_S4": 400,
+        "S2_S5": 370,
+        "S3_S4": 355,
+        "S3_S5": 391,
+        "S4_S5": 508
+      }
+    },
+    "auditoria": {
+      "ocorrencias": 36000,
+      "ids_distintos": 22263,
+      "ids_em_varios_cenarios": 9958,
+      "intersecoes": {
+        "S0_S1": 1122,
+        "S0_S2": 1134,
+        "S0_S3": 1127,
+        "S0_S4": 1079,
+        "S0_S5": 1101,
+        "S1_S2": 1113,
+        "S1_S3": 1077,
+        "S1_S4": 1109,
+        "S1_S5": 1094,
+        "S2_S3": 2246,
+        "S2_S4": 1149,
+        "S2_S5": 1119,
+        "S3_S4": 1102,
+        "S3_S5": 1140,
+        "S4_S5": 1626
+      }
+    }
+  },
+  "lotes_csv_sha256": "9b587749b726d283afc58a0e36cd207f955c90529cd951ccc40be871c57b5784"
+}

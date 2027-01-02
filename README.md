@@ -6,7 +6,9 @@ Orientação do Prof. Dr. Everton Coimbra de Araújo
 
 Quais falhas justificam bloquear uma implantação e quanto custa detectá-las? A pesquisa compara cinco configurações de CI/CD usando o CatIss, classificador de issues do GitHub em bug, melhoria e dúvida. O estudo pretende verificar se os gates identificam lotes inadequados e quantos lotes adequados acabam bloqueados.
 
-**Estado do projeto** — A [etapa 1](docs/1-preparacao-base-dados.md) consolidou 80.084 registros. A [etapa 2](docs/2-particionamento-dados.md) separou os cinco conjuntos por classe e período e verificou a ausência de IDs e textos compartilhados. A [etapa 3](docs/3-preparacao-otimizacao-catiss.md) selecionou e congelou o CatIss original em PyTorch FP32. A próxima etapa é a [indução de cenários adversos](docs/4-cenarios-adversos.md). Os pipelines e experimentos finais ainda estão planejados.
+**Estado do projeto** — A [etapa 4](docs/4-cenarios-adversos.md) gerou e verificou 30 pares de lotes para S0–S5. A próxima etapa é o [desenvolvimento dos pipelines](docs/5-pipelines.md). A avaliação dos gates ainda está planejada.
+
+A [etapa 1](docs/1-preparacao-base-dados.md) consolidou 80.084 registros. A [etapa 2](docs/2-particionamento-dados.md) separou os cinco conjuntos por classe e período e verificou a ausência de IDs e textos compartilhados. A [etapa 3](docs/3-preparacao-otimizacao-catiss.md) selecionou e congelou o CatIss original em PyTorch FP32.
 
 ## Roteiro de leitura
 
@@ -48,12 +50,12 @@ Cada documento reúne o histórico de trabalho, as verificações e o ponto de r
 | Caminho | Conteúdo |
 | --- | --- |
 | [docs/](docs/) | Transcrição, [figuras extraídas](docs/figuras/) e base de conhecimento do TCC |
-| [catiss/](catiss/) e [tests/](tests/) | Preparação, verificação de origem, particionamento e testes automatizados |
+| [catiss/](catiss/) e [tests/](tests/) | Preparação e particionamento da base, piloto, geração dos cenários e testes automatizados |
 | `artifacts/` | Arquivos gerados e bases externas locais, ignorados pelo Git |
 | [data/](data/README.md) | Dados de teste pré-processados do CatIss e instruções originais de acesso aos conjuntos |
 | [model/](model/README.md) | Configurações, arquivos do tokenizador e informações para obter o modelo salvo |
 | [notebooks/](notebooks/README.md) | Pré-processamento, treinamento e avaliação do projeto original |
-| [results/](results/README.md) | Relatório histórico da competição e evidências de [preparação](results/etapa-1/) e [particionamento](results/etapa-2/) em diretórios separados |
+| [results/](results/README.md) | Relatório histórico da competição e evidências de [preparação](results/etapa-1/), [particionamento](results/etapa-2/), [piloto](results/etapa-3/) e [cenários](results/etapa-4/) |
 
 ## Origem e créditos do CatIss
 
